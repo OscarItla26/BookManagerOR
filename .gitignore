@@ -10,3 +10,5 @@ desktop.ini
 # Archivos temporales
 *.log
 *.tmp
+# Credenciales de bases de datos
+config/database.local.php
